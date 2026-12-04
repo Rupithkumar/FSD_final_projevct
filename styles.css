@@ -1,0 +1,9 @@
+:root {color-scheme:light dark;font:17px/1.6 system-ui,sans-serif}
+body {margin:0;background:#fafbfc;color:#142236}
+body.dark-mode {background:#162232;color:#edf2f7}
+header,footer {padding:1.25rem 5%;background:#15344b;color:white}
+nav {display:flex;gap:1rem;flex-wrap:wrap}
+a {color:inherit}
+section,.hero {max-width:64rem;margin:auto;padding:1.5rem}
+img {max-width:100%;height:auto}
+button {padding:.55rem .9rem;cursor:pointer}
